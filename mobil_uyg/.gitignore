@@ -1,0 +1,63 @@
+# ==========================================
+# Python & Django (backend_api)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+backend_api/db.sqlite3
+backend_api/db.sqlite3-journal
+*.log
+.env
+
+# ==========================================
+# Flutter & Dart (mobile_app)
+# ==========================================
+mobile_app/.dart_tool/
+mobile_app/.packages
+mobile_app/build/
+mobile_app/.flutter-plugins
+mobile_app/.flutter-plugins-dependencies
+mobile_app/coverage/
+**/doc/api/
+*.iml
+*.ipr
+*.iws
+
+# Android / Gradle
+mobile_app/android/.gradle/
+mobile_app/android/captures/
+mobile_app/android/gradlew
+mobile_app/android/gradlew.bat
+mobile_app/android/local.properties
+mobile_app/android/**/GeneratedPluginRegistrant.java
+mobile_app/android/key.properties
+*.jks
+*.keystore
+
+# iOS / macOS / Windows / Linux geçici çıktıları
+mobile_app/ios/Pods/
+mobile_app/ios/.symlinks/
+mobile_app/ios/Flutter/Flutter.framework
+mobile_app/ios/Flutter/Flutter.podspec
+mobile_app/ios/Flutter/Generated.xcconfig
+mobile_app/ios/Flutter/ephemeral/
+mobile_app/macos/Flutter/ephemeral/
+mobile_app/windows/flutter/ephemeral/
+mobile_app/linux/flutter/ephemeral/
+
+# ==========================================
+# IDE & İşletim Sistemi
+# ==========================================
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

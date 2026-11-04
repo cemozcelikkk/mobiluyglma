@@ -1,0 +1,24 @@
+name: itsm_mobile
+description: "ITSM - Kurumsal Kişi Yönetim Sistemi Mobil Uygulaması"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # REST API ile HTTP (GET, POST, PUT, DELETE) iletişimi için
+  http: ^1.6.0
+  # Telefon arama (tel:) ve e-posta gönderme (mailto:) aksiyonları için
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

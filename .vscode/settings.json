@@ -1,0 +1,3 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/mobil_uyg/backend_api/.venv/Scripts/python.exe"
+}

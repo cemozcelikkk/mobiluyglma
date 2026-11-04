@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1) Backend API Başlat (Django 8000)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/mobil_uyg/backend_api/manage.py",
+      "python": "${workspaceFolder}/mobil_uyg/backend_api/.venv/Scripts/python.exe",
+      "cwd": "${workspaceFolder}/mobil_uyg/backend_api",
+      "args": ["runserver", "0.0.0.0:8000", "--noreload"],
+      "django": true
+    },
+    {
+      "name": "2) Mobil Uygulama Başlat (Flutter)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/mobil_uyg/mobile_app",
+      "program": "lib/main.dart",
+      "deviceId": "emulator-5554"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "HEPSİNİ BAŞLAT (Backend + Mobil)",
+      "configurations": [
+        "1) Backend API Başlat (Django 8000)",
+        "2) Mobil Uygulama Başlat (Flutter)"
+      ]
+    }
+  ]
+}
