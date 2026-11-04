@@ -61,3 +61,6 @@ mobile_app/linux/flutter/ephemeral/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Kişisel çalışma dokümanları
+KOD_SAVUNMASI_CALISMA_REHBERI.pdf
